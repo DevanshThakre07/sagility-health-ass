@@ -1,0 +1,22 @@
+# Proprietary case-study data — do NOT publish
+Case Study/
+Case Study - Machine Leaning.docx
+
+# Local Python dependencies
+deps/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter / local runtime
+.ipynb_checkpoints/
+.jupyter/
+.ipython/
+.matplotlib/
+
+# OS
+.DS_Store
+
+# Large executed notebook (optional — HTML is the main notebook deliverable)
+Healthcare_Provider_Fraud_Detection_Executed.ipynb
